@@ -1,5 +1,6 @@
 import express from 'express'
 import { createCollectionInvitationRoutes } from './collectionInvitations.js'
+import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { createAccountDeletionRoute } from './account/route.js'
@@ -33,8 +34,21 @@ export const createApp = () => {
   // JSON body parser for API routes
   app.use(express.json())
 
+  const association = JSON.parse(
+    readFileSync(path.join(publicPath, '.well-known/apple-app-site-association'), 'utf8'),
+  )
+  // Switch the universal link and the invitation page together. Preserve the
+  // original app's existing routes and never advertise two handlers for /join.
+  if (process.env.CHOMP_COLLECTION_APP === 'production') {
+    const details: { appID: string; paths: string[] }[] = association.applinks.details
+    const original = details.find(entry => entry.appID === 'K8MV5DQ32C.com.ethangrebmeier.chomp')
+    if (!original) throw new Error('Missing original Chomp app association')
+    for (const entry of details) entry.paths = entry.paths.filter(route => route !== '/join/*')
+    original.paths.push('/join/*')
+    association.applinks.details = details.filter(entry => entry.paths.length > 0)
+  }
   app.get('/.well-known/apple-app-site-association', (_req, res) => {
-    res.type('application/json').sendFile(path.join(publicPath, '.well-known/apple-app-site-association'), { dotfiles: 'allow' })
+    res.json(association)
   })
   app.use(createCollectionInvitationRoutes())
 
