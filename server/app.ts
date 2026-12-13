@@ -52,7 +52,7 @@ export const createApp = () => {
   })
   app.use(createCollectionInvitationRoutes())
 
-  app.use(express.static(distPath))
+  app.use(express.static(distPath, { extensions: ['html'] }))
   app.use('/.well-known', express.static(path.join(publicPath, '.well-known')))
 
   app.use(createShareRoutes())

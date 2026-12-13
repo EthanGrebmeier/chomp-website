@@ -1,5 +1,5 @@
 const EFFECTIVE_DATE = 'June 28, 2026'
-const LAST_UPDATED_DATE = 'June 28, 2026'
+const LAST_UPDATED_DATE = 'December 12, 2026'
 const LEGAL_ENTITY = 'Ethan Grebmeier'
 const CONTACT_EMAIL = 'contact@chompgrocery.com'
 const GOVERNING_JURISDICTION = 'the State of Washington, USA'
@@ -52,15 +52,20 @@ export default function TermsOfService() {
             <ul className="flex list-disc flex-col gap-2 pl-5">
               <li>
                 <strong className="font-semibold">Account creation.</strong> You can create an
-                account using Apple Sign In, Google Sign In, or an email magic code. You are
+                account using Sign in with Apple, Google or an email verification code. You are
                 responsible for the information associated with your account and for keeping your
                 sign-in method secure.
               </li>
               <li>
-                <strong className="font-semibold">Guest use.</strong> You may use the App as a guest
-                without creating a full account. Guest sessions are temporary and anonymous, and
-                content created in guest mode may be lost if you do not sign in. If you later sign
-                in, your guest content may be associated with your account.
+                <strong className="font-semibold">Guest use.</strong> In Chomp 2, guest collections
+                stay on your device until you create an account to sync them. Signing in to an
+                existing account leaves them separate. Removing the app can erase guest content.
+                Earlier versions used anonymous guest sessions. Content from earlier versions does
+                not transfer automatically.{' '}
+                <a className="underline underline-offset-4" href="/support">
+                  Contact support
+                </a>{' '}
+                to ask about recovery.
               </li>
               <li>
                 <strong className="font-semibold">Account security.</strong> You are responsible for
@@ -78,8 +83,8 @@ export default function TermsOfService() {
             <p>
               Subject to these Terms, we grant you a personal, limited, non-exclusive,
               non-transferable, revocable license to download and use the App for your own personal,
-              non-commercial purposes. These Terms do not transfer any ownership rights in the App to
-              you.
+              non-commercial purposes. These Terms do not transfer any ownership rights in the App
+              to you.
             </p>
           </section>
 
@@ -101,8 +106,8 @@ export default function TermsOfService() {
               </li>
               <li>
                 <strong className="font-semibold">Responsibility.</strong> You are solely
-                responsible for Your Content and for ensuring you have the rights necessary to add it
-                to the App.
+                responsible for Your Content and for ensuring you have the rights necessary to add
+                it to the App.
               </li>
             </ul>
           </section>
@@ -110,23 +115,25 @@ export default function TermsOfService() {
           <section className="flex flex-col gap-3">
             <h2 className="text-xl font-bold uppercase">5. Shared Lists and Collaboration</h2>
             <p>
-              Chomp lets you share a grocery list with other users by inviting them with a join
-              code. When you share a list, the people you share it with can view and modify the
-              shared list and its items. You are responsible for who you invite and for the content
-              you choose to share. Do not include sensitive personal information in shared lists. The
-              owner of a list controls who has access to it and may remove access at any time.
+              In Chomp 2, you share an entire collection, including lists, recipes and meal plans.
+              Members can view and edit shared content. Share invitations only with people you
+              trust. Anyone with an active link or code can join after signing in. Owners can
+              disable a code or remove a member. Disabling a code does not remove existing members.
+              Earlier versions shared individual lists.
             </p>
           </section>
 
           <section className="flex flex-col gap-3">
-            <h2 className="text-xl font-bold uppercase">6. Recipe Imports and Third-Party Content</h2>
+            <h2 className="text-xl font-bold uppercase">
+              6. Recipe Imports and Third-Party Content
+            </h2>
             <p>
-              The App lets you import recipes from the web by submitting a URL, which we send to our
-              recipe-parsing service to extract recipe and ingredient details. Imported content
-              originates from third parties, and we do not control, endorse, or guarantee the
-              accuracy, completeness, or legality of that content. You are responsible for ensuring
-              your use of imported content complies with the source website&rsquo;s terms and
-              applicable law.
+              Only submit public recipe links that you have permission to use. Chomp 2 uses OpenAI
+              to extract recipes and categorize ingredients. Check the imported details against the
+              source before saving. Imported content originates from third parties, and we do not
+              control, endorse, or guarantee the accuracy, completeness, or legality of that
+              content. You are responsible for ensuring your use of imported content complies with
+              the source website&rsquo;s terms and applicable law.
             </p>
           </section>
 
@@ -147,8 +154,8 @@ export default function TermsOfService() {
                 or its infrastructure.
               </li>
               <li>
-                Reverse engineer, decompile, or attempt to extract the source code of the App, except
-                to the extent permitted by law.
+                Reverse engineer, decompile, or attempt to extract the source code of the App,
+                except to the extent permitted by law.
               </li>
               <li>
                 Use automated means to access or scrape the App in a manner that burdens our systems
@@ -204,16 +211,17 @@ export default function TermsOfService() {
           <section className="flex flex-col gap-3">
             <h2 className="text-xl font-bold uppercase">11. Termination</h2>
             <p>
-              You may stop using the App and delete your account at any time by contacting us at{' '}
+              You can delete your Chomp 2 account under Account → Delete account. You can transfer
+              eligible collections to another member or delete them for everyone. For help deleting
+              an account or data from an earlier version, contact us at{' '}
               <a className="underline underline-offset-4" href={`mailto:${CONTACT_EMAIL}`}>
                 {CONTACT_EMAIL}
-              </a>{' '}
-              or using the in-app account deletion option where available. We may suspend or
-              terminate your access to the App at any time, with or without notice, if we reasonably
-              believe you have violated these Terms or to protect the App or its users. Upon
-              termination, the license granted to you ends, and the sections of these Terms that by
-              their nature should survive will continue to apply, including ownership, disclaimers,
-              limitations of liability, and dispute provisions.
+              </a>
+              . We may suspend or terminate your access to the App at any time, with or without
+              notice, if we reasonably believe you have violated these Terms or to protect the App
+              or its users. Upon termination, the license granted to you ends, and the sections of
+              these Terms that by their nature should survive will continue to apply, including
+              ownership, disclaimers, limitations of liability, and dispute provisions.
             </p>
           </section>
 
@@ -234,10 +242,10 @@ export default function TermsOfService() {
               TO THE MAXIMUM EXTENT PERMITTED BY LAW, {LEGAL_ENTITY.toUpperCase()} AND ITS
               AFFILIATES, OFFICERS, EMPLOYEES, AND AGENTS WILL NOT BE LIABLE FOR ANY INDIRECT,
               INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS,
-              OR GOODWILL, ARISING FROM OR RELATED TO YOUR USE OF THE APP. OUR TOTAL LIABILITY FOR ANY
-              CLAIM RELATING TO THE APP WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID US TO USE
-              THE APP IN THE TWELVE MONTHS BEFORE THE CLAIM OR USD $50. SOME JURISDICTIONS DO NOT
-              ALLOW CERTAIN LIMITATIONS, SO SOME OF THESE LIMITATIONS MAY NOT APPLY TO YOU.
+              OR GOODWILL, ARISING FROM OR RELATED TO YOUR USE OF THE APP. OUR TOTAL LIABILITY FOR
+              ANY CLAIM RELATING TO THE APP WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID US TO
+              USE THE APP IN THE TWELVE MONTHS BEFORE THE CLAIM OR USD $50. SOME JURISDICTIONS DO
+              NOT ALLOW CERTAIN LIMITATIONS, SO SOME OF THESE LIMITATIONS MAY NOT APPLY TO YOU.
             </p>
           </section>
 
@@ -252,7 +260,9 @@ export default function TermsOfService() {
           </section>
 
           <section className="flex flex-col gap-3">
-            <h2 className="text-xl font-bold uppercase">15. Apple App Store and Google Play Terms</h2>
+            <h2 className="text-xl font-bold uppercase">
+              15. Apple App Store and Google Play Terms
+            </h2>
             <p>
               If you download the App from a third-party app store, your use is also subject to that
               store&rsquo;s terms. For the Apple App Store, the standard{' '}
@@ -265,8 +275,8 @@ export default function TermsOfService() {
                 Licensed Application End User License Agreement
               </a>{' '}
               applies, and you acknowledge that Apple is not responsible for the App or its support,
-              and is a third-party beneficiary of these Terms with the right to enforce them. Where a
-              conflict exists between these Terms and the applicable store terms, the store terms
+              and is a third-party beneficiary of these Terms with the right to enforce them. Where
+              a conflict exists between these Terms and the applicable store terms, the store terms
               control to the extent of the conflict for that distribution.
             </p>
           </section>
@@ -284,9 +294,9 @@ export default function TermsOfService() {
           <section className="flex flex-col gap-3">
             <h2 className="text-xl font-bold uppercase">17. Governing Law and Disputes</h2>
             <p>
-              These Terms are governed by the laws of {GOVERNING_JURISDICTION}, without regard to its
-              conflict-of-laws principles. You agree that any dispute arising out of or relating to
-              these Terms or the App will be resolved in the courts located in{' '}
+              These Terms are governed by the laws of {GOVERNING_JURISDICTION}, without regard to
+              its conflict-of-laws principles. You agree that any dispute arising out of or relating
+              to these Terms or the App will be resolved in the courts located in{' '}
               {GOVERNING_JURISDICTION}, unless applicable law requires otherwise, and you consent to
               their jurisdiction.
             </p>
@@ -297,8 +307,8 @@ export default function TermsOfService() {
             <ul className="flex list-disc flex-col gap-2 pl-5">
               <li>
                 <strong className="font-semibold">Entire agreement.</strong> These Terms, together
-                with our Privacy Policy, constitute the entire agreement between you and us regarding
-                the App.
+                with our Privacy Policy, constitute the entire agreement between you and us
+                regarding the App.
               </li>
               <li>
                 <strong className="font-semibold">Severability.</strong> If any provision of these
@@ -310,9 +320,9 @@ export default function TermsOfService() {
                 provision is not a waiver of our right to do so later.
               </li>
               <li>
-                <strong className="font-semibold">Assignment.</strong> You may not assign these Terms
-                without our consent; we may assign them in connection with a merger, acquisition, or
-                sale of assets.
+                <strong className="font-semibold">Assignment.</strong> You may not assign these
+                Terms without our consent; we may assign them in connection with a merger,
+                acquisition, or sale of assets.
               </li>
             </ul>
           </section>

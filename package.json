@@ -8,7 +8,7 @@
     "dev": "concurrently -k -n client,server -c blue,green \"vite\" \"tsx --watch server/index.ts\"",
     "dev:client": "vite",
     "dev:server": "tsx --watch server/index.ts",
-    "build": "vite build && tsup server/index.ts --format esm --out-dir server/dist",
+    "build": "vite build && tsx render-pages.ts && tsup server/index.ts --format esm --out-dir server/dist",
     "start": "node server/dist/index.js",
     "preview": "vite preview",
     "lint": "eslint .",

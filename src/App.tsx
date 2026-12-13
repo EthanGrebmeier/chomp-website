@@ -42,7 +42,7 @@ export default function App() {
         <div className="px-6 pt-6 md:px-12 md:pt-12">
           <h1 className="text-6xl font-bold uppercase leading-none text-chomp-cream -translate-x-2 sm:text-7xl md:text-8xl">Chomp</h1>
           <p className="mt-4 max-w-64 text-base font-light uppercase leading-5 text-chomp-cream sm:text-lg sm:leading-6 md:text-xl">
-            Don&apos;t let grocery planning eat into your time.
+            Don&apos;t let meal planning eat into your time.
           </p>
         </div>
 
