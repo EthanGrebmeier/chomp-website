@@ -1,5 +1,5 @@
 const EFFECTIVE_DATE = 'June 28, 2026'
-const LAST_UPDATED_DATE = 'December 12, 2026'
+const LAST_UPDATED_DATE = 'December 13, 2026'
 const LEGAL_ENTITY = 'Ethan Grebmeier'
 const CONTACT_EMAIL = 'contact@chompgrocery.com'
 const GOVERNING_JURISDICTION = 'the State of Washington, USA'
@@ -60,8 +60,10 @@ export default function TermsOfService() {
                 <strong className="font-semibold">Guest use.</strong> In Chomp 2, guest collections
                 stay on your device until you create an account to sync them. Signing in to an
                 existing account leaves them separate. Removing the app can erase guest content.
-                Earlier versions used anonymous guest sessions. Content from earlier versions does
-                not transfer automatically.{' '}
+                When you verify the same email address in Chomp 2, eligible content from an earlier
+                account transfers automatically to a private collection. This is a one-time copy
+                of synced data. Guest content, previous sharing permissions and changes after the
+                migration cutoff are excluded. Some content may be unavailable.{' '}
                 <a className="underline underline-offset-4" href="/support">
                   Contact support
                 </a>{' '}

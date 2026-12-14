@@ -21,9 +21,19 @@ export default function Support() {
           <section className="flex flex-col gap-3" id="recovery">
             <h2 className="text-xl font-bold uppercase">Moving to Chomp 2</h2>
             <p>
-              Chomp 2 does not automatically bring over lists, recipes or accounts from earlier
-              versions. Before updating, open the original app online, let it sync and save a copy
-              of anything you only have on your phone.
+              Sign in with the same email address you verified in the original Chomp. If asked,
+              finish creating your Chomp 2 account. For eligible accounts, Chomp automatically
+              restores a one-time copy of your synced lists, recipes, Saved Items and meal plans
+              in a private collection called My Collection. Stay online while it downloads.
+            </p>
+            <p>
+              Only lists you owned can transfer. Invite people again if you want to share.
+              Anyone who joins can see the entire collection, including your recipes.
+            </p>
+            <p>
+              The copy includes changes synced before the migration cutoff. Save a separate copy
+              of recent edits and anything stored only on your phone. Guest data, changes after
+              the cutoff and accounts with a different email need individual review.
             </p>
             <p>
               If you already updated and your lists are missing, keep the app installed.{' '}

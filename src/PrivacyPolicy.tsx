@@ -1,5 +1,5 @@
 const EFFECTIVE_DATE = 'June 28, 2026'
-const LAST_UPDATED_DATE = 'December 12, 2026'
+const LAST_UPDATED_DATE = 'December 13, 2026'
 const LEGAL_ENTITY = 'Ethan Grebmeier'
 const CONTACT_EMAIL = 'contact@chompgrocery.com'
 const GOVERNING_JURISDICTION = 'the State of Washington, USA'
@@ -100,11 +100,16 @@ export default function PrivacyPolicy() {
             </p>
             <h3 className="text-base font-semibold uppercase">Earlier versions of Chomp</h3>
             <p>
-              Earlier versions used anonymous guest sessions and separate account storage. Chomp 2
-              does not automatically import those records. We keep earlier records and encrypted
-              recovery copies separately for support. If you request recovery, we use your contact
-              details and account information to verify ownership before reviewing what we can
-              restore. Contact{' '}
+              We use verified email addresses and ownership records to match eligible accounts
+              from earlier versions of Chomp. When you verify the same address in Chomp 2, we
+              automatically copy eligible synced content into a private collection. This includes
+              lists you owned, recipes, Saved Items, stores and meal plans. Guest data and old
+              sharing permissions do not transfer automatically.
+            </p>
+            <p>
+              We keep earlier records and encrypted recovery copies separately for support. If
+              you request recovery, we use your contact details and account information to verify
+              ownership. Contact{' '}
               <a className="underline underline-offset-4" href="/support">
                 support
               </a>{' '}
